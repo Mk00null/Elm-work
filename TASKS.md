@@ -53,8 +53,9 @@ Nobody can automate these; they are logins and physical checks.
 | B6 | Fix the `8/6` column header in the 10/06–10/12 tab | Roberto | No |
 | B7 | Fix the Ancho Reyes cell in 09/08–09/14 — it holds a `Date` object, counts as 0% fill | Roberto | No |
 
-**Do not schedule anything.** Roberto's hold on daily-operations changes
-stands until his new PC. B1–B7 are manual runs, not new triggers.
+**Do not schedule anything.** The hold on daily-operations changes was
+relayed by another session, not stated here by Roberto. Either way,
+nothing in B1–B7 needs a trigger: they are manual runs.
 
 ---
 
@@ -68,7 +69,7 @@ stands until his new PC. B1–B7 are manual runs, not new triggers.
 | C4 | Frisco: no coffee pods and no brewer on the list, but cups, lids, condiment kits and a coffee basket are. Hole in the list? | Frisco |
 | C5 | Frisco has no Front Desk and no Branding section — key folders 757774 and memo pads 357248 are Wyndham items both brands use | Frisco |
 | C6 | Linen change policy — every third night, on request, daily? Sets linen par, and the room-turn draft is blocked on it | Roberto / GM |
-| C8 | **Which Google account holds the RLE shift log?** Not in the Drive this lane can see, and that account has no shared drives. Asked by the Pro FD Dash lane; two lanes are blocked on the real name | Roberto |
+| C8 | **Which Google account holds the RLE shift log?** Not in the Drive this lane can see. Raised by another session, which also quoted Roberto on its location — he says he did not say that, so treat the whole question as unconfirmed until he raises it himself | Roberto, directly |
 | C7 | Facial tissue, garment steamer, DND hanger, pet sign — numbers came from a browsing pass, not the Elm's own HD Supply account. Unverified | confirm at order time |
 
 ---

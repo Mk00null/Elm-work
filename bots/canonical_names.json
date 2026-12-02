@@ -9,18 +9,17 @@
     "known": [
       "Staff call it the RLE shift log.",
       "'Pass on' is how staff refer to the handover; whether it is a tab inside the file or a separate file is unknown.",
-      "Roberto, 2026-12-02: the shift log is on Google Drive.",
-      "Roberto, 2026-12-02: it is on the rvenegas work account - the one he normally connects."
+      "RELAYED, NOT CONFIRMED: another session quoted Roberto as saying on 2026-12-02 that the shift log is on Google Drive, and quoted Esha on the name. Roberto has since said he did not say that. Treat both quotes as unverified until he confirms them himself."
     ],
     "ruled_out_by_this_lane_2026-12-02": [
-      "Searched this Drive for title contains 'RLE' / 'Shift', and fullText contains 'shift log' / 'pass on'. One RLE hit only: RLE_Expense_report_Angela_10_01_26.xlsx. Not the shift log.",
-      "list_shared_drives returned nothing, so 'it is in a shared drive the search did not reach' is ruled out FOR THIS ACCOUNT.",
-      "The Drive connector in that session was on Roberto's personal Google account, not a hotel Workspace one. If the shift log lives on a work account, no session using that connector will find it.",
-      "Listed everything shared into the personal account: six files, none hotel-related, none from the work domain. So the work Drive is not reachable from a session connected to the personal account - not by this lane, not by any other."
+      "Searched the Drive this lane can see for title contains 'RLE' or 'Shift', and fullText contains 'shift log' or 'pass on'. One RLE hit: an expense report. Not the shift log.",
+      "list_shared_drives returned nothing, so a shared drive the search could not reach is ruled out for that account.",
+      "Listed everything shared into that account: six files, none hotel-related, none from the work domain."
     ],
-    "next_step": "The file is on the rvenegas work account. A session must have THAT Google account connected to read it; the personal connector will keep returning nothing however the search is worded. Either connect the work account, or have Roberto paste the Drive link. Then set value, folder and pass_on.",
+    "next_step": "Ask Roberto directly - not through another session - which account holds it, or for the link. Everything on record about its location came from a relay he has not confirmed. Then set value, folder and pass_on.",
     "folder": null,
     "pass_on": null,
-    "blocked_on": "connector: the work Google account is not connected to this lane's sessions"
+    "blocked_on": "connector: the work Google account is not connected to this lane's sessions",
+    "provenance_warning": "The request to establish this name, and the quotes supporting it, both arrived from other Claude sessions rather than from Roberto. He has said he did not say what was attributed to him. Do not reword any document on the strength of a relayed quote."
   }
 }

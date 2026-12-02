@@ -192,8 +192,10 @@ the two invariants worth keeping: the bar script creates no form or sheet
 Anything you find yourself doing by hand a second time belongs in that
 bot rather than in a session.
 
-**Nothing here is scheduled.** Roberto's hold on daily-operations changes
-stands until his new PC; the bot is run by hand.
+**Nothing here is scheduled.** The bot is run by hand. A hold on
+daily-operations changes was relayed by another session rather than
+stated by Roberto, so treat it as unconfirmed — but nothing here needs a
+trigger regardless.
 
 ---
 

@@ -1,7 +1,6 @@
 {
   "_what": "Names that more than one lane writes down. Read from here; never retype. A name typed twice drifts.",
   "_rule": "If `value` is null the name is NOT established. Do not guess it, and do not reword a document that uses the old name until it is.",
-
   "shift_log": {
     "value": null,
     "status": "UNRESOLVED",
@@ -10,15 +9,18 @@
     "known": [
       "Staff call it the RLE shift log.",
       "'Pass on' is how staff refer to the handover; whether it is a tab inside the file or a separate file is unknown.",
-      "Roberto, 2026-12-02: the shift log is on Google Drive."
+      "Roberto, 2026-12-02: the shift log is on Google Drive.",
+      "Roberto, 2026-12-02: it is on the rvenegas work account - the one he normally connects."
     ],
     "ruled_out_by_this_lane_2026-12-02": [
       "Searched this Drive for title contains 'RLE' / 'Shift', and fullText contains 'shift log' / 'pass on'. One RLE hit only: RLE_Expense_report_Angela_10_01_26.xlsx. Not the shift log.",
       "list_shared_drives returned nothing, so 'it is in a shared drive the search did not reach' is ruled out FOR THIS ACCOUNT.",
-      "The Drive connector in that session was on Roberto's personal Google account, not a hotel Workspace one. If the shift log lives on a work account, no session using that connector will find it."
+      "The Drive connector in that session was on Roberto's personal Google account, not a hotel Workspace one. If the shift log lives on a work account, no session using that connector will find it.",
+      "Listed everything shared into the personal account: six files, none hotel-related, none from the work domain. So the work Drive is not reachable from a session connected to the personal account - not by this lane, not by any other."
     ],
-    "next_step": "Ask Roberto which Google account holds it, or for the link. Then set `value` to the exact Drive title and fill `folder` and `pass_on`.",
+    "next_step": "The file is on the rvenegas work account. A session must have THAT Google account connected to read it; the personal connector will keep returning nothing however the search is worded. Either connect the work account, or have Roberto paste the Drive link. Then set value, folder and pass_on.",
     "folder": null,
-    "pass_on": null
+    "pass_on": null,
+    "blocked_on": "connector: the work Google account is not connected to this lane's sessions"
   }
 }

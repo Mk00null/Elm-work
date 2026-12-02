@@ -69,7 +69,8 @@ nothing in B1–B7 needs a trigger: they are manual runs.
 | C4 | Frisco: no coffee pods and no brewer on the list, but cups, lids, condiment kits and a coffee basket are. Hole in the list? | Frisco |
 | C5 | Frisco has no Front Desk and no Branding section — key folders 757774 and memo pads 357248 are Wyndham items both brands use | Frisco |
 | C6 | Linen change policy — every third night, on request, daily? Sets linen par, and the room-turn draft is blocked on it | Roberto / GM |
-| C8 | **Which Google account holds the RLE shift log?** Not in the Drive this lane can see. Raised by another session, which also quoted Roberto on its location — he says he did not say that, so treat the whole question as unconfirmed until he raises it himself | Roberto, directly |
+| C8 | **Confirm the shift log.** Reported as "RLE Shift Log - 2026", a Google Doc on the work account, 16 tabs. Recorded in `bots/canonical_names.json` but unverified here — the id is unreachable from this lane's connector. Needed before anyone rewords "Log book" in FD row na02 or the SOP drafts | Roberto, directly |
+| C9 | **Does the doc's "Damage pricing" tab agree with `bots/glossary_es.json`?** This lane's values came from the September damages workbook; the doc's tab is unread. Unmeasured, not a finding | whoever can open the doc |
 | C7 | Facial tissue, garment steamer, DND hanger, pet sign — numbers came from a browsing pass, not the Elm's own HD Supply account. Unverified | confirm at order time |
 
 ---

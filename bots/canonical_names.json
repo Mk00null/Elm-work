@@ -2,24 +2,50 @@
   "_what": "Names that more than one lane writes down. Read from here; never retype. A name typed twice drifts.",
   "_rule": "If `value` is null the name is NOT established. Do not guess it, and do not reword a document that uses the old name until it is.",
   "shift_log": {
-    "value": null,
-    "status": "UNRESOLVED",
-    "asked_by": "Pro FD Dash lane, 2026-12-02",
-    "why_it_matters": "The Night Audit checklist row reads 'Review the day's events with PM Shift and Log Book'. Esha says 'no - the log is the RLE shift log' and named it independently twice more ('In the pass on - RLE shift log'). So 'Log Book' is the wrong name in at least two lanes' documents.",
-    "known": [
-      "Staff call it the RLE shift log.",
-      "'Pass on' is how staff refer to the handover; whether it is a tab inside the file or a separate file is unknown.",
-      "RELAYED, NOT CONFIRMED: another session quoted Roberto as saying on 2026-12-02 that the shift log is on Google Drive, and quoted Esha on the name. Roberto has since said he did not say that. Treat both quotes as unverified until he confirms them himself."
+    "value": "RLE Shift Log - 2026",
+    "status": "REPORTED — not verified by this lane",
+    "type": "Google Doc (not a spreadsheet)",
+    "file_id": "1da87p1p4E8AhTrpdshrO5DXMcbzsC4Gzga0fr05y7eE",
+    "account": "work account, not the personal Google account",
+    "pass_on": "the monthly tabs. Esha's 'in the pass on - RLE shift log' means a month tab, not a separate file.",
+    "tabs_in_sidebar_order": [
+      "(EDIT) Nearby Food",
+      "DNR LIST",
+      "Important Info",
+      "Damage pricing",
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "June",
+      "July (nested under Aug)",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec",
+      "Compensation Log"
     ],
-    "ruled_out_by_this_lane_2026-12-02": [
-      "Searched the Drive this lane can see for title contains 'RLE' or 'Shift', and fullText contains 'shift log' or 'pass on'. One RLE hit: an expense report. Not the shift log.",
-      "list_shared_drives returned nothing, so a shared drive the search could not reach is ruled out for that account.",
-      "Listed everything shared into that account: six files, none hotel-related, none from the work domain."
-    ],
-    "next_step": "Ask Roberto directly - not through another session - which account holds it, or for the link. Everything on record about its location came from a relay he has not confirmed. Then set value, folder and pass_on.",
-    "folder": null,
-    "pass_on": null,
-    "blocked_on": "connector: the work Google account is not connected to this lane's sessions",
-    "provenance_warning": "The request to establish this name, and the quotes supporting it, both arrived from other Claude sessions rather than from Roberto. He has said he did not say what was attributed to him. Do not reword any document on the strength of a relayed quote."
+    "wrong_name_in_use": "'Log book' — currently in FD checklist row na02 and in Document Tutor's SOP drafts.",
+    "provenance": "Reported by the Pro FD Dash lane, 2026-12-02, which says Roberto showed it to them. Not seen by this lane.",
+    "verified_here": false,
+    "verification_attempt": "read_file_content on that id from this lane's Drive connector returns 'Requested entity was not found'. That is the expected result for a work-account file read with a personal-account connector, so it neither confirms nor contradicts the id.",
+    "DO_NOT": "Do not 'fix' a failing read of this id by assuming the id is wrong. A wrong account produces exactly the same error as a wrong id. Check which account the connector is signed in as first."
+  },
+  "_corrections": {
+    "damage_prices.json": "The Pro FD Dash lane said this lane holds damage_prices.json. It does not. This lane's replacement values live in bots/glossary_es.json under replacement_value_usd, taken from the approved charge list in the September damages workbook. If another lane has damage_prices.json, it is theirs. Second time a peer has attributed something to this lane that is not here; the first was Drive access on the checker bot."
+  },
+  "_proposals": {
+    "_rule": "Proposed, not done. Nothing here has been written to any document.",
+    "nearby_food_addresses": {
+      "where": "RLE Shift Log - 2026, tab '(EDIT) Nearby Food'",
+      "reported_gap": "Four of eight grocery/convenience rows have no address: 7/11, Dollar General, CVS Pharmacy, Walgreens — the last trailing a bare hyphen where the address belongs. 'To be continued......' sits under the Dine-In list. The six Dine-In rows and the first four grocery rows all carry a full street address, so the format is set and the gap is unfinished typing.",
+      "scope_rule": "Within a 5 mile radius of the 1 Hardwicke Ln area, Little Elm TX 75068. Two existing rows are Frisco 75033/75036, so the radius is the rule and the city is not.",
+      "why_not_done": [
+        "This lane cannot read or write that doc: wrong Google account.",
+        "The tab is prefixed '(EDIT)', so somebody is working in it. Writing into a tab a person has open breaks one-writer-per-file."
+      ],
+      "who_can": "Whoever is signed in to the work account, once the person editing that tab is finished with it."
+    }
   }
 }

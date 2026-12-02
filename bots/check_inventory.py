@@ -189,7 +189,10 @@ def check_canonical_names():
     for key, entry in names.items():
         if key.startswith("_") or not isinstance(entry, dict):
             continue
-        if entry.get("value"):
+        if entry.get("value") and entry.get("verified_here") is False:
+            mark("warn", "name REPORTED, unverified: " + key,
+                 str(entry["value"])[:40])
+        elif entry.get("value"):
             mark("pass", "name set: " + key, str(entry["value"])[:40])
         else:
             mark("warn", "name UNRESOLVED: " + key,

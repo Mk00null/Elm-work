@@ -1,0 +1,24 @@
+{
+  "_what": "Names that more than one lane writes down. Read from here; never retype. A name typed twice drifts.",
+  "_rule": "If `value` is null the name is NOT established. Do not guess it, and do not reword a document that uses the old name until it is.",
+
+  "shift_log": {
+    "value": null,
+    "status": "UNRESOLVED",
+    "asked_by": "Pro FD Dash lane, 2026-12-02",
+    "why_it_matters": "The Night Audit checklist row reads 'Review the day's events with PM Shift and Log Book'. Esha says 'no - the log is the RLE shift log' and named it independently twice more ('In the pass on - RLE shift log'). So 'Log Book' is the wrong name in at least two lanes' documents.",
+    "known": [
+      "Staff call it the RLE shift log.",
+      "'Pass on' is how staff refer to the handover; whether it is a tab inside the file or a separate file is unknown.",
+      "Roberto, 2026-12-02: the shift log is on Google Drive."
+    ],
+    "ruled_out_by_this_lane_2026-12-02": [
+      "Searched this Drive for title contains 'RLE' / 'Shift', and fullText contains 'shift log' / 'pass on'. One RLE hit only: RLE_Expense_report_Angela_10_01_26.xlsx. Not the shift log.",
+      "list_shared_drives returned nothing, so 'it is in a shared drive the search did not reach' is ruled out FOR THIS ACCOUNT.",
+      "The Drive connector in that session was on Roberto's personal Google account, not a hotel Workspace one. If the shift log lives on a work account, no session using that connector will find it."
+    ],
+    "next_step": "Ask Roberto which Google account holds it, or for the link. Then set `value` to the exact Drive title and fill `folder` and `pass_on`.",
+    "folder": null,
+    "pass_on": null
+  }
+}

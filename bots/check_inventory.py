@@ -173,6 +173,28 @@ def check_script(path):
     n = len(re.findall(r"^function ", src, re.M))
     mark("pass", "top-level functions", str(n))
 
+def check_canonical_names():
+    """Names shared with other lanes. An unresolved one is reported every
+    run so it cannot quietly rot into a guess."""
+    say("\n=== canonical names ===")
+    path = os.path.join(ROOT, "bots", "canonical_names.json")
+    if not os.path.exists(path):
+        mark("warn", "canonical_names.json present", "not found")
+        return
+    try:
+        names = json.load(open(path, encoding="utf-8"))
+    except Exception as e:
+        mark("fail", "canonical_names.json parses", str(e)[:60])
+        return
+    for key, entry in names.items():
+        if key.startswith("_") or not isinstance(entry, dict):
+            continue
+        if entry.get("value"):
+            mark("pass", "name set: " + key, str(entry["value"])[:40])
+        else:
+            mark("warn", "name UNRESOLVED: " + key,
+                 (entry.get("next_step") or "")[:60])
+
 def main():
     stamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     say("THE ELM - inventory check    %s" % stamp)
@@ -181,6 +203,7 @@ def main():
     for s in SHEETS:
         check_sheet(os.path.join(ROOT, s), glossary)
     check_script(os.path.join(ROOT, SCRIPT))
+    check_canonical_names()
 
     say("\n" + "-" * 58)
     say("pass %d   warn %d   fail %d" % (results["pass"], results["warn"], results["fail"]))

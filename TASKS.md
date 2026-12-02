@@ -26,6 +26,7 @@ exits non-zero if anything failed. Needs `pip install python-docx`.
 | A7 | HD Supply warnings still in the text | Elm housekeeping |
 | A8 | The bar script creates no form or sheet | `ElmBar_Code_v6.gs` |
 | A9 | `formatDateShort` handles a real `Date` | `ElmBar_Code_v6.gs` |
+| A10 | Unresolved canonical names are reported | `bots/canonical_names.json` |
 
 **A8 is the one that matters most.** The printed QR at the bar points at
 one form id. Anything that creates a form mints a new URL and the QR dies.
@@ -67,6 +68,7 @@ stands until his new PC. B1–B7 are manual runs, not new triggers.
 | C4 | Frisco: no coffee pods and no brewer on the list, but cups, lids, condiment kits and a coffee basket are. Hole in the list? | Frisco |
 | C5 | Frisco has no Front Desk and no Branding section — key folders 757774 and memo pads 357248 are Wyndham items both brands use | Frisco |
 | C6 | Linen change policy — every third night, on request, daily? Sets linen par, and the room-turn draft is blocked on it | Roberto / GM |
+| C8 | **Which Google account holds the RLE shift log?** Not in the Drive this lane can see, and that account has no shared drives. Asked by the Pro FD Dash lane; two lanes are blocked on the real name | Roberto |
 | C7 | Facial tissue, garment steamer, DND hanger, pet sign — numbers came from a browsing pass, not the Elm's own HD Supply account. Unverified | confirm at order time |
 
 ---
@@ -91,3 +93,6 @@ stands until his new PC. B1–B7 are manual runs, not new triggers.
 - **Discrepancies are flagged in the row text**, not silently corrected,
   so the person ordering sees them.
 - **The bar script edits the existing form and sheet by id.** Never create.
+- **Names shared with other lanes live in `bots/canonical_names.json`**, read
+  from there, never retyped. A null value means the name is not established:
+  do not guess it and do not reword a document that uses the old one.
